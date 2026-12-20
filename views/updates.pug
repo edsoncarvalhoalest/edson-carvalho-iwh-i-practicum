@@ -1,0 +1,19 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="utf-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    title= title
+    link(rel="stylesheet" href="/css/style.css")
+  body
+    main.container
+      h1 Add an Integration Project
+      a(href="/") Return to the homepage
+      form(method="post" action="/update-cobj")
+        label(for="name") Name
+        input#name(type="text" name="name" maxlength="100" required)
+        label(for="status") Status
+        input#status(type="text" name="status" maxlength="100" required)
+        label(for="summary") Summary
+        input#summary(type="text" name="summary" maxlength="255" required)
+        button(type="submit") Create project
