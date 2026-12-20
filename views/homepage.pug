@@ -1,0 +1,27 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="utf-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    title= title
+    link(rel="stylesheet" href="/css/style.css")
+  body
+    main.container
+      h1 Integration Projects
+      p A sample CRM object for the HubSpot Academy practicum.
+      a.action(href="/update-cobj") Add to this table
+      if records.length
+        table
+          thead
+            tr
+              th Name
+              th Status
+              th Summary
+          tbody
+            each record in records
+              tr
+                td= record.properties.name
+                td= record.properties.status
+                td= record.properties.summary
+      else
+        p.empty No integration projects yet. Add the first one with the form above.
